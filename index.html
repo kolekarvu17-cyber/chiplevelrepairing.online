@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Chip Level Repairing - Professional Laptop Repair & Upgrade Services in Pimple Nilakh, Pune. Screen replacement, battery repair, motherboard fix and more.">
-    <title>Chip Level Repairing - Expert Laptop Repair Pune</title>
+        content="chip level Repairing - Professional Laptop Re-pair & Upgrade Services in Pimple Nilakh, Pimpri Chinchwad, Pune. Screen replacement, battery re-pair, motherboard fix and more.">
+    <title>chip level Repairing - Expert Laptop Re-pair Pune</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
@@ -23,6 +23,81 @@
         gtag('js', new Date());
         gtag('config', 'AW-18111789232');
     </script>
+    <style>
+        /* Inline styles for Terms & Conditions Section and Modal */
+        .terms-section {
+            padding: 4rem 0;
+            background: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+        }
+        .terms-card {
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .terms-card h3 {
+            font-size: 1.25rem;
+            color: #111827;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .terms-card h3:first-of-type {
+            margin-top: 0;
+        }
+        .terms-card p, .terms-card ul {
+            color: #4b5563;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        .terms-card ul {
+            padding-left: 1.5rem;
+        }
+        .terms-card li {
+            margin-bottom: 0.5rem;
+        }
+        /* Modal Styles */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+        .modal-content {
+            background: #ffffff;
+            width: 100%;
+            max-width: 800px;
+            max-height: 85vh;
+            border-radius: 12px;
+            overflow-y: auto;
+            padding: 2rem;
+            position: relative;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1.25rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #4b5563;
+        }
+        .modal-close:hover {
+            color: #111827;
+        }
+    </style>
 </head>
 
 <body>
@@ -33,20 +108,18 @@
     <div class="cursor-dot" id="cursor-dot"></div>
     <div class="cursor-outline" id="cursor-outline"></div>
 
-
-
     <!-- ===== NAVBAR ===== -->
     <header class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#home" class="brand-logo">
-                <span class="brand-primary">Chip Level</span><span class="brand-secondary"> Repairing</span>
+                <span class="brand-primary">chip level</span><span class="brand-secondary"> Repairing</span>
             </a>
             <nav class="nav-links" id="nav-links">
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#about" class="nav-link">About Us</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#why-us" class="nav-link">Why Us</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="contact.html" class="nav-link">Contact</a>
             </nav>
             <a href="tel:7822834318" class="nav-call-btn">
                 <span class="call-icon">📞</span> +91 7822834318
@@ -65,12 +138,12 @@
         <div class="hero-content">
             <div class="hero-badges">
                 <p class="hero-tagline" data-aos="fade-down" data-aos-delay="100">⭐ 4.9/5 Google Rating</p>
-                <p class="hero-tagline" data-aos="fade-down" data-aos-delay="200">⚡ Same Day Repair</p>
+                <p class="hero-tagline" data-aos="fade-down" data-aos-delay="200">⚡ Same Day Re-pair</p>
                 <p class="hero-tagline" data-aos="fade-down" data-aos-delay="300">✅ No Fix - No Fee</p>
             </div>
-            <h1 data-aos="fade-up" data-aos-delay="400">Expert Laptop Repair<br>& Upgrade Services</h1>
+            <h1 data-aos="fade-up" data-aos-delay="400">Expert Laptop Re-pair<br>& Upgrade Services</h1>
             <p class="hero-sub" data-aos="fade-up" data-aos-delay="600">Fast diagnostics, genuine parts, and
-                professional chip-level repair in Pimple Nilakh, Pune.
+                professional chip-level re-pair in Pimple Nilakh, Pimpri Chinchwad, Pune.
             </p>
             <div class="hero-actions" data-aos="fade-up" data-aos-delay="800">
                 <a href="tel:7822834318" class="btn-primary-call">📞 Call Now: +91 7822834318</a>
@@ -80,37 +153,37 @@
     </section>
 
     <!-- ===== TRUST SIGNAL ===== -->
-    <section class="section bg-white" id="trust-signal" style="padding: 3rem 0; border-bottom: 1px solid #e5e7eb;">
+    <!-- <section class="section bg-white" id="trust-signal" style="padding: 3rem 0; border-bottom: 1px solid #e5e7eb;">
         <div class="container">
             <div class="section-header" data-aos="fade-up" style="margin-bottom: 0;">
-                <h2 style="font-size: 1.5rem; color: #111827; margin-bottom: 1rem;">Trusted Local Laptop Repair Service in Pune</h2>
+                <h2 style="font-size: 1.5rem; color: #111827; margin-bottom: 1rem;">Trusted Local Laptop Re-pair Service in Pune</h2>
                 <p style="max-width: 800px; margin: 0 auto; color: #4b5563; font-size: 1rem; line-height: 1.6;">
-                    We provide only <strong>physical laptop repair services</strong> at our repair shop. 
+                    We provide only <strong>physical laptop re-pair services</strong> at our re-pair shop. 
                     <strong>No remote access or online technical support.</strong> Customers must visit our service center or request our physical doorstep service. 
-                    We are an independent local repair service and are not affiliated with any brand like HP, Dell, Apple, etc.
+                    We are an independent local re-pair service and are not affiliated with any laptop manufacturer or brand.
                 </p>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- ===== INFINITE MARQUEE ===== -->
     <div class="marquee-container">
         <div class="marquee-content">
-            <span>⚡ SAME DAY REPAIR</span>
+            <span>⚡ SAME DAY RE-PAIR</span>
             <span class="dot">•</span>
             <span>⭐ 100% SECURE</span>
             <span class="dot">•</span>
             <span>✅ GENUINE PARTS</span>
             <span class="dot">•</span>
-            <span>🛡️ REPAIR TECHNICIANS</span>
+            <span>🛡️ RE-PAIR TECHNICIANS</span>
             <span class="dot">•</span>
-            <span>⚡ SAME DAY REPAIR</span>
+            <span>⚡ SAME DAY RE-PAIR</span>
             <span class="dot">•</span>
             <span>⭐ 100% SECURE</span>
             <span class="dot">•</span>
             <span>✅ GENUINE PARTS</span>
             <span class="dot">•</span>
-            <span>🛡️ REPAIR TECHNICIANS</span>
+            <span>🛡️ RE-PAIR TECHNICIANS</span>
             <span class="dot">•</span>
         </div>
     </div>
@@ -126,9 +199,9 @@
                 <div class="service-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="5"
                     data-tilt-glare="true" data-tilt-max-glare="0.2">
                     <img src="professional_general_repair_1777614000352.png"
-                        alt="Laptop Repair">
+                        alt="Laptop Re-pair">
                     <div class="service-info">
-                        <h3>Laptop Repair</h3>
+                        <h3>Laptop Re-pair</h3>
                         <a href="tel:7822834318" class="service-call-btn">📞 Call Now</a>
                     </div>
                 </div>
@@ -142,7 +215,7 @@
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="5"
                     data-tilt-glare="true" data-tilt-max-glare="0.2">
-                    <img src="professional_battery_repair_1777613832007.png" alt="Battery Repair">
+                    <img src="professional_battery_repair_1777613832007.png" alt="Battery Re-pair">
                     <div class="service-info">
                         <h3>Battery Replacement</h3>
                         <a href="tel:7822834318" class="service-call-btn">📞 Call Now</a>
@@ -167,9 +240,9 @@
                 </div>
                 <div class="service-card" data-aos="fade-up" data-aos-delay="600" data-tilt data-tilt-max="5"
                     data-tilt-glare="true" data-tilt-max-glare="0.2">
-                    <img src="professional_motherboard_repair_1777613925359.png" alt="Motherboard Chip-Level Repair">
+                    <img src="professional_motherboard_repair_1777613925359.png" alt="Motherboard Chip-Level Re-pair">
                     <div class="service-info">
-                        <h3>Motherboard Chip-Level Repair</h3>
+                        <h3>Motherboard Chip-Level Re-pair</h3>
                         <a href="tel:7822834318" class="service-call-btn">📞 Call Now</a>
                     </div>
                 </div>
@@ -185,24 +258,6 @@
         </div>
     </section>
 
-    <!-- ===== BRANDS WE REPAIR ===== -->
-    <div class="brands-section">
-        <div class="container">
-            <div class="brands-wrapper">
-                <span class="brands-title">Expert Repair For:</span>
-                <div class="brands-grid">
-                    <span>DELL</span>
-                    <span>HP</span>
-                    <span>LENOVO</span>
-                    <span>APPLE</span>
-                    <span>ASUS</span>
-                    <span>ACER</span>
-                    <span>MSI</span>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- ===== WHY US ===== -->
     <section class="section bg-white" id="why-us">
         <div class="container">
@@ -214,7 +269,7 @@
                 <div class="why-card" data-aos="flip-left" data-aos-delay="100" data-tilt data-tilt-scale="1.05">
                     <div class="why-icon primary">⚡</div>
                     <h3>Fast Turnaround</h3>
-                    <p>Most repairs completed same day. We value your time as much as you do.</p>
+                    <p>Most re-pairs completed same day. We value your time as much as you do.</p>
                 </div>
                 <div class="why-card" data-aos="flip-left" data-aos-delay="200" data-tilt data-tilt-scale="1.05">
                     <div class="why-icon primary">🔬</div>
@@ -224,12 +279,12 @@
                 <div class="why-card" data-aos="flip-left" data-aos-delay="300" data-tilt data-tilt-scale="1.05">
                     <div class="why-icon primary">✅</div>
                     <h3>Genuine Parts</h3>
-                    <p>We only use OEM-quality components to ensure lasting repairs.</p>
+                    <p>We only use OEM-quality components to ensure lasting re-pairs.</p>
                 </div>
                 <div class="why-card" data-aos="flip-left" data-aos-delay="400" data-tilt data-tilt-scale="1.05">
                     <div class="why-icon primary">🛡️</div>
                     <h3>Warranty Provided</h3>
-                    <p>All our repairs come with a service warranty for your peace of mind.</p>
+                    <p>All our re-pairs come with a service warranty for your peace of mind.</p>
                 </div>
             </div>
         </div>
@@ -240,15 +295,15 @@
         <div class="container">
             <div class="section-header" data-aos="fade-up">
                 <h2>ABOUT US</h2>
-                <p>Your Trusted Local Repair Shop</p>
+                <p>Your Trusted Local Re-pair Shop</p>
             </div>
             <div class="about-content" data-aos="fade-up" style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
-                <p style="margin-bottom: 1rem; color: #4b5563;">With over <strong>5+ years of experience</strong>, Chip Level Repairing is a leading <strong>local repair shop</strong> located in Pimple Nilakh, Pune. We specialize in <strong>chip-level repair expertise</strong>, ensuring your devices get the best physical care. We also offer convenient <strong>doorstep service available</strong> across Pune.</p>
+                <p style="margin-bottom: 1rem; color: #4b5563;">With over <strong>5+ years of experience</strong>, chip level Repairing is a leading <strong>local re-pair shop</strong> located in Pimple Nilakh, Pimpri Chinchwad, Pune. We specialize in <strong>chip-level re-pair expertise</strong>, ensuring your devices get the best physical care. We also offer convenient <strong>doorstep service available</strong> across Pune.</p>
             </div>
             <div class="achievements-grid">
                 <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100">
                     <span class="achievement-num">5000+</span>
-                    <p>Laptops Repaired</p>
+                    <p>Laptops Re-paired</p>
                 </div>
                 <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200">
                     <span class="achievement-num">1500+</span>
@@ -279,26 +334,26 @@
                         <span>📞</span>
                     </div>
                     <h3>Call Us</h3>
-                    <a href="tel:7822834318">+91 7822834318</a><br>
+                    <a href="tel:7822834318">+91 7822834318</a>
                 </div>
                 <div class="contact-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-scale="1.05">
                     <div class="contact-icon-wrap primary">
                         <span>✉️</span>
                     </div>
                     <h3>Email Us</h3>
-                    <a href="mailto:laptopservicecenter2004@gmail.com">laptopservicecenter2004@gmail.com</a>
+                    <a href="mailto:chiplevelsolution004@gmail.com">chiplevelsolution004@gmail.com</a>
                 </div>
                 <div class="contact-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-scale="1.05">
                     <div class="contact-icon-wrap primary">
                         <span>📍</span>
                     </div>
                     <h3>Visit Us</h3>
-                    <p><strong>Chip Level Repairing</strong><br>Office No. 214, Water's Square Mall,<br>Vishal Nagar, Pimple Nilakh,<br>Pune - 411027, Maharashtra.<br><strong>Working Hours:</strong> Mon-Sat, 10 AM - 8 PM</p>
+                    <p><strong>chip level Repairing</strong><br>Shop No: 0214 Water's Square Mall,<br>Dp Road, Vishal Nagar, Pimple Nilakh,<br>411027 Pimpri Chinchwad, Pune.<br><strong>Working Hours:</strong> Mon-Sat, 10 AM - 8 PM</p>
                 </div>
             </div>
             
             <div class="map-container" data-aos="fade-up" style="margin-top: 3rem; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.263595562772!2d73.7745779758569!3d18.562145767936165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf6893608d01%3A0x67a99f11a43a054d!2sWater&#39;s%20Square!5e0!3m2!1sen!2sin!4v1720000000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe src="https://maps.google.com/maps?q=Water's%20Square%20Mall,%20DP%20Road,%20Vishal%20Nagar,%20Pimple%20Nilakh,%20Pimpri%20Chinchwad,%20Pune%20411027&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </div>
     </section>
@@ -308,24 +363,55 @@
         <div class="container">
             <div class="section-header" data-aos="fade-up">
                 <h2>CUSTOMER REVIEWS</h2>
-                <p>What our clients say about our repair services</p>
+                <p>What our clients say about our re-pair services</p>
             </div>
             <div class="reviews-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
                 <div class="review-card" data-aos="fade-up" data-aos-delay="100" style="background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
                     <div style="color: #f59e0b; font-size: 1.25rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
-                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Great laptop repair service in Pune! My screen was completely broken and they replaced it within hours. Highly recommended."</p>
-                    <h4 style="font-weight: 600;">- Rahul Shinde</h4>
+                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Great laptop re-pair service in Pune! My screen was completely broken and they replaced it within hours. Highly recommended."</p>
+                    <h4 style="font-weight: 600;">- Rohan Sabale</h4>
                 </div>
                 <div class="review-card" data-aos="fade-up" data-aos-delay="200" style="background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
                     <div style="color: #f59e0b; font-size: 1.25rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
-                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Quick and affordable doorstep service. The repair technician fixed the motherboard issue right in front of me."</p>
-                    <h4 style="font-weight: 600;">- Priya Mane</h4>
+                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Quick and affordable doorstep service. The re-pair technician fixed the motherboard issue right in front of me."</p>
+                    <h4 style="font-weight: 600;">- Om Shinde</h4>
                 </div>
                 <div class="review-card" data-aos="fade-up" data-aos-delay="300" style="background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
                     <div style="color: #f59e0b; font-size: 1.25rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
-                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Excellent chip-level repair. They fixed my laptop when another local shop told me to throw it away."</p>
-                    <h4 style="font-weight: 600;">- Amit Goyal</h4>
+                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Excellent chip-level re-pair. They fixed my laptop when another local shop told me to throw it away."</p>
+                    <h4 style="font-weight: 600;">-Harsh Sawant</h4>
                 </div>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="300" style="background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <div style="color: #f59e0b; font-size: 1.25rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+                    <p style="font-style: italic; color: #4b5563; margin-bottom: 1rem;">"Excellent service and fair pricing. Highly recommended for any laptop re-pair needs."</p>
+                    <h4 style="font-weight: 600;">-Shivam Kale</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TERMS & CONDITIONS ===== -->
+    <section class="terms-section" id="terms" data-aos="fade-in">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Terms & Conditions</h2>
+                <p>Please read our service guidelines and policies carefully</p>
+            </div>
+            <div class="terms-card" data-aos="fade-up">
+                <h3>1. Service Scope & Physical Re-pair Only</h3>
+                <p>chip level Repairing provides physical laptop diagnostics, component replacement, and chip-level re-pairs at our service center in Pimple Nilakh, Pimpri Chinchwad, Pune, or via physical doorstep service. We do not provide remote software troubleshooting or online-only technical support.</p>
+
+                <h3>2. Data Backup & Liability</h3>
+                <p>Customers are strictly advised to back up all important files and data prior to handing over any device for re-pair. chip level Repairing is not liable for any data loss, corruption, or leakage that may occur during diagnostics or re-pair work.</p>
+
+                <h3>3. Estimates & Approvals</h3>
+                <p>Diagnostic fees (if applicable) and re-pair estimates will be communicated prior to starting any work. Work proceeds only after customer approval.</p>
+
+                <h3>4. Warranty on Re-pairs</h3>
+                <p>All replaced parts and re-pair services carry a limited warranty as specified on your invoice. Warranty is void if the device shows signs of physical damage, liquid spillage, or unauthorized tampering after service.</p>
+
+                <h3>5. Independent Provider Status</h3>
+                <p>chip level Repairing is an independent local re-pair center and is not an authorized service center for any laptop manufacturer or brand.</p>
             </div>
         </div>
     </section>
@@ -334,12 +420,12 @@
     <section class="disclaimer-section" data-aos="fade-in">
         <div class="container">
             <h2>Disclaimer</h2>
-            <p>The information provided on this website is for general informational purposes only. <strong>Chip Level
-                    Repairing</strong> makes no guarantees regarding the results of services or repair outcomes.</p>
-            <p>While we strive to provide accurate and up-to-date information, actual repair results may vary depending
+            <p>The information provided on this website is for general informational purposes only. <strong>chip level
+                    Repairing</strong> makes no guarantees regarding the results of services or re-pair outcomes.</p>
+            <p>While we strive to provide accurate and up-to-date information, actual re-pair results may vary depending
                 on the device's condition, age, internal components, and other unforeseen technical factors.</p>
-            <p>Customers are strongly advised to back up all important data before submitting any device for repair.
-                <strong>Chip Level Repairing shall not be held responsible for data loss under any circumstances.</strong>
+            <p>Customers are strongly advised to back up all important data before submitting any device for re-pair.
+                <strong>chip level Repairing shall not be held responsible for data loss under any circumstances.</strong>
             </p>
         </div>
     </section>
@@ -348,8 +434,8 @@
     <footer class="site-footer">
         <div class="container footer-grid">
             <div class="footer-col" data-aos="fade-right" data-aos-delay="100">
-                <h3 class="footer-brand"><span class="brand-primary">Chip Level</span> Repairing</h3>
-                <p>Professional Laptop repair and upgrade services you can trust for speed, quality, and reliability.
+                <h3 class="footer-brand"><span class="brand-primary">chip level</span> Repairing</h3>
+                <p>Professional Laptop re-pair and upgrade services you can trust for speed, quality, and reliability.
                 </p>
                 <div class="social-links">
                     <a href="#" aria-label="Facebook">f</a>
@@ -364,15 +450,15 @@
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#services">Services</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#terms">Terms &amp; Conditions</a></li>
                     <li><a href="privacy.html">Privacy Policy</a></li>
-                    <li><a href="terms.html">Terms & Conditions</a></li>
                 </ul>
             </div>
             <div class="footer-col" data-aos="fade-left" data-aos-delay="300">
                 <h4>Services</h4>
                 <ul>
-                    <li>Laptop Repair</li>
+                    <li>Laptop Re-pair</li>
                     <li>Screen</li>
                     <li>Battery</li>
                     <li>SSD Upgrade</li>
@@ -383,25 +469,46 @@
             <div class="footer-col" data-aos="fade-left" data-aos-delay="400">
                 <h4>Contact Info</h4>
                 <ul class="contact-info-list">
-                    <li><span>📞</span>
-                        <div style="display:inline-block; vertical-align: top;">
-                            <a href="tel:7822834318">+91 7822834318</a><br>
-                        </div>
-                    </li>
-                    <li><span>✉️</span> <a href="mailto:laptopservicecenter2004@gmail.com">laptopservicecenter2004@gmail.com</a></li>
-                    <li><span>📍</span> Office No. 214, Water's Square Mall, Vishal Nagar, Pimple Nilakh, Pune - 411027</li>
+                    <li><span>📞</span> <a href="tel:7822834318">+91 7822834318</a></li>
+                    <li><span>✉️</span> <a
+                            href="mailto:chiplevelsolution004@gmail.com">chiplevelsolution004@gmail.com</a></li>
+                    <li><span>📍</span> Shop No: 0214 Water's Square Mall, Dp Road, Vishal Nagar, Pimple Nilakh, 411027 Pimpri Chinchwad, Pune</li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 Chip Level Repairing. All Rights Reserved.</p>
-            <p style="font-size: 12px; margin-top: 10px; color: var(--text-muted);">Chip Level Repairing is an independent repair service provider and is not affiliated with any laptop brands such as HP, Dell, Lenovo, Apple, Asus, etc.</p>
+            <p>© 2026 chip level Repairing. All Rights Reserved.</p>
+            <p style="font-size: 12px; margin-top: 10px; color: #9ca3af;">chip level Repairing is an independent re-pair service provider and is not affiliated with any laptop manufacturer or brand.</p>
         </div>
     </footer>
 
+    <!-- ===== TERMS MODAL POPUP ===== -->
+    <div class="modal-overlay" id="termsModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeTermsModal" aria-label="Close Modal">&times;</button>
+            <h2 style="margin-bottom: 1.5rem; color: #111827;">Terms & Conditions</h2>
+            <div style="color: #4b5563; font-size: 0.95rem; line-height: 1.6;">
+                <h3 style="color: #111827; margin-bottom: 0.5rem;">1. Service Scope & Physical Re-pair Only</h3>
+                <p>chip level Repairing provides physical laptop diagnostics, component replacement, and chip-level re-pairs at our service center in Pimple Nilakh, Pimpri Chinchwad, Pune, or via physical doorstep service. We do not provide remote software troubleshooting or online-only technical support.</p>
+
+                <h3 style="color: #111827; margin-top: 1rem; margin-bottom: 0.5rem;">2. Data Backup & Liability</h3>
+                <p>Customers are strictly advised to back up all important files and data prior to handing over any device for re-pair. chip level Repairing is not liable for any data loss, corruption, or leakage that may occur during diagnostics or re-pair work.</p>
+
+                <h3 style="color: #111827; margin-top: 1rem; margin-bottom: 0.5rem;">3. Estimates & Approvals</h3>
+                <p>Diagnostic fees (if applicable) and re-pair estimates will be communicated prior to starting any work. Work proceeds only after customer approval.</p>
+
+                <h3 style="color: #111827; margin-top: 1rem; margin-bottom: 0.5rem;">4. Warranty on Re-pairs</h3>
+                <p>All replaced parts and re-pair services carry a limited warranty as specified on your invoice. Warranty is void if the device shows signs of physical damage, liquid spillage, or unauthorized tampering after service.</p>
+
+                <h3 style="color: #111827; margin-top: 1rem; margin-bottom: 0.5rem;">5. Independent Provider Status</h3>
+                <p>chip level Repairing is an independent local re-pair center and is not an authorized service center for any laptop manufacturer or brand.</p>
+            </div>
+        </div>
+    </div>
+
     <!-- ===== FLOATING BUTTONS ===== -->
     <div class="fab-container">
-        <a href="https://wa.me/917822834318?text=Hello%20Chip%20Level%20Repairing,%20I%20need%20help%20with%20my%20laptop."
+        <a href="https://wa.me/917822834318?text=Hello%20chip%20level%20Repairing,%20I%20need%20help%20with%20my%20laptop."
             class="fab-whatsapp" aria-label="Chat on WhatsApp">
             <span class="fab-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="white">
@@ -410,7 +517,7 @@
                 </svg>
             </span>
         </a>
-        <a href="tel:9370925891" class="fab-call" id="fab-call" aria-label="Call Now">
+        <a href="tel:7822834318" class="fab-call" id="fab-call" aria-label="Call Now">
             <span class="fab-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white">
                     <path d="M20 15.5c-1.2 0-2.4-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.4-5.1-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1-.3-1.1-.5-2.3-.5-3.5 0-.6-.4-1-1-1H4c-.6 0-1 .4-1 1 0 9.4 7.6 17 17 17 .6 0 1-.4 1-1v-3.5c0-.6-.4-1-1-1z"/>
@@ -432,6 +539,35 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <!-- Custom JS -->
     <script src="script.js"></script>
+    <!-- Modal script -->
+    <script>
+        const termsLink = document.querySelector('a[href="#terms"]');
+        const termsModal = document.getElementById('termsModal');
+        const closeTermsModal = document.getElementById('closeTermsModal');
+
+        if (termsLink && termsModal) {
+            termsLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                termsModal.style.display = 'flex';
+            });
+        }
+        if (closeTermsModal && termsModal) {
+            closeTermsModal.addEventListener('click', function() {
+                termsModal.style.display = 'none';
+            });
+            window.addEventListener('click', function(e) {
+                if (e.target === termsModal) {
+                    termsModal.style.display = 'none';
+                }
+            });
+        }
+
+        window.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                if (termsModal) termsModal.style.display = 'none';
+            }
+        });
+    </script>
 </body>
 
 </html>
