@@ -107,7 +107,16 @@ window.addEventListener('scroll', () => {
 
 // ===== 100% ADVANCED ANIMATIONS JS =====
 
-
+// 1. Preloader Fade Out
+window.addEventListener('load', () => {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+        setTimeout(() => {
+            preloader.style.transform = 'translateY(-100%)';
+            setTimeout(() => preloader.remove(), 800);
+        }, 500); // give it half a second to show up
+    }
+});
 
 // 2. Scroll Progress Bar
 const scrollProgress = document.getElementById('scroll-progress');
@@ -144,7 +153,7 @@ if (window.matchMedia("(pointer: fine)").matches) {
         link.addEventListener('mouseenter', () => {
             cursorOutline.style.width = '60px';
             cursorOutline.style.height = '60px';
-            cursorOutline.style.backgroundColor = 'rgba(0, 189, 165, 0.1)';
+            cursorOutline.style.backgroundColor = 'rgba(16, 185, 129, 0.1)';
         });
         link.addEventListener('mouseleave', () => {
             cursorOutline.style.width = '40px';
