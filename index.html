@@ -2,16 +2,40 @@
 <html lang="en">
 
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WLNQV4PM"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+        const termsLink = document.querySelector('a[href="#terms"]');
+        const termsModal = document.getElementById('termsModal');
+        const closeTermsModal = document.getElementById('closeTermsModal');
 
-      gtag('config', 'GTM-WLNQV4PM');
-      gtag('config', 'AW-18620968672');
+        if (termsLink && termsModal) {
+            termsLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                termsModal.style.display = 'flex';
+            });
+        }
+        if (closeTermsModal && termsModal) {
+            closeTermsModal.addEventListener('click', function() {
+                termsModal.style.display = 'none';
+            });
+            window.addEventListener('click', function(e) {
+                if (e.target === termsModal) {
+                    termsModal.style.display = 'none';
+                }
+            });
+        }
+
+        document.addEventListener('click', function(e) {
+            const callLink = e.target.closest('a[href^="tel:"]');
+            if (!callLink) return;
+
+            if (typeof gtag_report_conversion === 'function' && typeof gtag === 'function') {
+                e.preventDefault();
+                gtag_report_conversion(callLink.getAttribute('href'));
+            }
+        });
     </script>
+
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
@@ -25,14 +49,7 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <meta name="theme-color" content="#10b981">
 
-    <!-- ✅ PASTE GOOGLE TAG HERE -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18111789232"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'AW-18111789232');
-    </script>
+    
     <style>
         /* Inline styles for Terms & Conditions Section and Modal */
         .terms-section {
